@@ -1,0 +1,34 @@
+# >>> nis-tooling (managed: edit .nis-context/tooling.json, then re-run apply_tooling.py)
+.env
+.env.*
+*.pem
+*.key
+secrets/
+.venv/
+venv/
+node_modules/
+__pycache__/
+*.pyc
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.egg-info/
+dist/
+build/
+coverage/
+*.log
+.DS_Store
+package-lock.json
+yarn.lock
+pnpm-lock.yaml
+uv.lock
+poetry.lock
+*.zip
+*.tar.gz
+*.sqlite3
+*.db
+*.pkl
+.astro/
+jobbot.zip
+public/**/*.pdf
+# <<< nis-tooling

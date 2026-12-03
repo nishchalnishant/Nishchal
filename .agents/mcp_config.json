@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "context7": {
+      "serverUrl": "https://mcp.context7.com/mcp"
+    },
+    "astro-docs": {
+      "serverUrl": "https://mcp.docs.astro.build/mcp"
+    }
+  }
+}

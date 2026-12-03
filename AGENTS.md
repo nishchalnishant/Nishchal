@@ -19,6 +19,13 @@
 - Never print, log or commit secrets (broker TOTP keys, API keys, tokens). They live in server secrets or `.env` files and stay out of git.
 - Before finishing, leave a short note of what changed and what's next in the repo's `NOTES.md` (create it if missing), so the next agent or thread can pick up from there.
 
+## Work efficiently (tokens are limited and shared across parallel threads)
+
+- Start with the `orient` skill, finish with `verify` (if this repo has it) and then `handoff`. These live in `.claude/skills/` and `.agents/skills/`.
+- Search before reading (`rg -n`), read only the line ranges you need, and pipe long output through `tail`/`head`.
+- For library or framework docs, use the `context7` MCP (or `astro-docs` in the site repo) instead of guessing or broad web searches.
+- Keep replies short: what changed, the result of the checks, and what's next. No step-by-step narration.
+
 ## This project: personal site (nishchalnishant.in)
 
 An Astro site that's Nis's personal website. Cheat sheets are published here under `/cheatsheets/` (interview prep, MLOps, system design, numbers register, live runbook). Product notes are in `prd.md`.
